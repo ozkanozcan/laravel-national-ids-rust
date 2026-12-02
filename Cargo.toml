@@ -10,7 +10,7 @@ repository = "https://github.com/ozkanozcan/laravel-national-ids-rust"
 documentation = "https://docs.rs/laravel-national-ids"
 readme = "README.md"
 keywords = ["laravel", "validation", "tax-id", "national-id", "ozsuite"]
-categories = ["web-programming", "validation"]
+categories = ["web-programming", "value-formatting"]
 include = ["src/**", "examples/**", "tests/**", "data/**", "Cargo.toml", "README.md", "CHANGELOG.md", "LICENSE"]
 
 [features]
