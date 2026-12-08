@@ -9,7 +9,7 @@ errors, a validation rule and a masking helper. It is the Rust counterpart of
 [`davidepastore/codice-fiscale`](https://github.com/davidepastore/codice-fiscale), in the spirit of Python's
 [`python-stdnum`](https://github.com/arthurdejong/python-stdnum).
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is pre-1.0 and its API may change. All framework code lives in
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x to 0.3.x) is pre-1.0 and its API may change. All framework code lives in
 > the `integration` module behind the `laravel` feature, so a framework change only touches that layer. The
 > validators do not depend on the framework.
 
